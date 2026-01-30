@@ -9,7 +9,7 @@ redirect_from:
 
 I am a first-year PhD student in the Department of Computing at the [Hong Kong Polytechnic University](https://www.polyu.edu.hk/), advised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/). I received my Master’s degree from the [University of Electronic Science and Technology of China](https://www.uestc.edu.cn/) in 2025, supervised by [Prof. Lin Liu](https://faculty.uestc.edu.cn/liulinMOEMIL/zh_CN/index.htm). I obtained my Bachelor’s degree from the [UESTC](https://www.uestc.edu.cn/) in 2022. 
 
-[Email](mailto:gzhu663663@gmail.com) / [Github](https://github.com/GuanghaoZhu663) / [Google Scholar](https://scholar.google.com.hk/citations?user=DLCTYXwAAAAJ&hl=zh-CN&oi=sra)
+[Email](mailto:guanghao663.zhu@connect.polyu.hk) / [Github](https://github.com/GuanghaoZhu663) / [Google Scholar](https://scholar.google.com.hk/citations?user=DLCTYXwAAAAJ&hl=zh-CN&oi=sra)
 
 Research Interests
 ======
