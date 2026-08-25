@@ -10,11 +10,11 @@
 locale                   : "en-US"
 title                    : "Guanghao Zhu"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
+name                     : &name "Guanghao Zhu"
+description              : &description "PhD student working on multimodal large language models"
 url                      : https://guanghaozhu663.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "GuanghaoZhu663/GuanghaoZhu663.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,7 +24,7 @@ author:
   avatar           : "GuanghaoZhu.jpg"
   name             : "Guanghao Zhu"
   pronouns         : # example: "she/her"  
-  bio              : "First-year PhD student at PolyU"
+  bio              : "PhD student at The Hong Kong Polytechnic University"
   location         : "Hong Kong SAR, China"
   #employer         : "UESTC"
   uri              : # URL

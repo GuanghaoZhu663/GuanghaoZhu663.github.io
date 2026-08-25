@@ -7,51 +7,76 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD student in the Department of Computing at the [Hong Kong Polytechnic University](https://www.polyu.edu.hk/), advised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/). I received my Master’s degree from the [University of Electronic Science and Technology of China](https://www.uestc.edu.cn/) in 2025, supervised by [Prof. Lin Liu](https://faculty.uestc.edu.cn/liulinMOEMIL/zh_CN/index.htm). I obtained my Bachelor’s degree from the [UESTC](https://www.uestc.edu.cn/) in 2022. 
+I am a Ph.D. student in the Department of Computing at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/), advised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/). I received my Master's degree in Electronic Information from the [University of Electronic Science and Technology of China (UESTC)](https://www.uestc.edu.cn/) in 2025, supervised by [Prof. Lin Liu](https://faculty.uestc.edu.cn/liulinMOEMIL/zh_CN/index.htm). I obtained my Bachelor's degree in Optoelectronic Information Science and Engineering from UESTC in 2022.
 
-[Email](mailto:guanghao663.zhu@connect.polyu.hk) / [Github](https://github.com/GuanghaoZhu663) / [Google Scholar](https://scholar.google.com.hk/citations?user=DLCTYXwAAAAJ&hl=zh-CN&oi=sra)
+[Email](mailto:guanghao663.zhu@connect.polyu.hk) / [GitHub](https://github.com/GuanghaoZhu663) / [Google Scholar](https://scholar.google.com.hk/citations?user=DLCTYXwAAAAJ&hl=zh-CN&oi=sra)
 
-Research Interests
-======
-My current research interests mainly focus on the field of multimodal large language models (MLLMs) and medical LLMs, with previous research experience in semi-supervised learning and medical image segmentation.
+## Research Interests
 
-Publications and Manuscripts
-======
+My research focuses on biomedical multimodal large language models, with particular interests in continual pretraining, domain knowledge enhancement, multimodal data curation, efficient large-scale training, and model adaptation. I also have research experience in semi-supervised medical image segmentation and micro-expression analysis.
 
-![The framework of our Infi-MMR](/images/mmr1_framework_update.png)  
-[Infi-MMR: Curriculum-based Unlocking Multimodal Reasoning via Phased Reinforcement Learning in Multimodal Small Language Models](https://arxiv.org/abs/2505.23091)  
-Zeyu Liu, Yuhang Liu, **Guanghao Zhu**, Congkai Xie, Zhen Li, Jianbo Yuan, Xinyao Wang, Qing Li, Shing-Chi Cheung, Shengyu Zhang, Fei Wu, Hongxia Yang*  
-*Arxiv*, 2025  
+## Publications and Manuscripts
+
+**[Beyond Captions: Context-Grounded Reconstruction for Biomedical Multimodal Continued Pretraining](https://arxiv.org/abs/2606.01049)**<br>
+**Guanghao Zhu**, Zeyu Liu, Zhitian Hou, Pengkai Wang, Zhijie Sang, Yang Yu, Minheng Ni, Wenjun Wang, Yanggan Gu, Shuo Cai, Congkai Xie, Jianmin Wu, Hongxia Yang<sup>*</sup><br>
+*Under review; arXiv:2606.01049.*<br>
+[Paper](https://arxiv.org/abs/2606.01049)
+
+<p align="center"><img src="/images/pipeline_PMC_InterCPT.png" alt="Pipeline of Beyond Captions" style="width: 100%; height: auto;" loading="lazy"></p>
+
+**[InfiMed-Foundation: Pioneering Advanced Multimodal Medical Models with Compute-Efficient Pre-Training and Multi-Stage Fine-Tuning](https://arxiv.org/abs/2509.22261)**<br>
+**Guanghao Zhu**, Zhitian Hou, Zeyu Liu, Zhijie Sang, Congkai Xie, Hongxia Yang<sup>*</sup><br>
+*arXiv:2509.22261, 2025.*<br>
+[Paper](https://arxiv.org/abs/2509.22261) / [Model](https://huggingface.co/InfiX-ai/InfiMed-Foundation-4B)
+
+<p align="center"><img src="/images/training_pipeline_infimed_foundation.png" alt="Training pipeline of InfiMed-Foundation" style="width: 100%; height: auto;" loading="lazy"></p>
+
+**[AstMatch: Adversarial Self-Training Consistency Framework for Semi-Supervised Medical Image Segmentation](https://www.sciencedirect.com/science/article/pii/S0925231225011634)**<br>
+**Guanghao Zhu**, Jing Zhang, Juanxiu Liu, Xiaohui Du, Ruqian Hao, Yong Liu, Lin Liu<sup>*</sup><br>
+*Neurocomputing, 2025.*<br>
+[Paper](https://www.sciencedirect.com/science/article/pii/S0925231225011634) / [Code](https://github.com/GuanghaoZhu663/AstMatch)
+
+<p align="center"><img src="/images/AstMatch.png" alt="Framework of AstMatch" style="width: 100%; height: auto;" loading="lazy"></p>
+
+**[Three-Stream Temporal-Shift Attention Network Based on Self-Knowledge Distillation for Micro-Expression Recognition](https://arxiv.org/abs/2406.17538)**<br>
+**Guanghao Zhu**, Lin Liu, Yuhao Hu, Haixin Sun, Fang Liu, Xiaohui Du, Ruqian Hao, Juanxiu Liu, Yong Liu, Jing Zhang<sup>*</sup><br>
+*Under review; arXiv:2406.17538.*<br>
+[Paper](https://arxiv.org/abs/2406.17538) / [Code](https://github.com/GuanghaoZhu663/SKD-TSTSAN)
+
+<p align="center"><img src="/images/SKD-TSTSAN.png" alt="Framework of SKD-TSTSAN" style="width: 100%; height: auto;" loading="lazy"></p>
+
+**[UADSN: Uncertainty-Aware Dual-Stream Network for Facial Nerve Segmentation](https://ieeexplore.ieee.org/abstract/document/10822625/)**<br>
+**Guanghao Zhu**, Lin Liu, Jing Zhang, Xiaohui Du, Ruqian Hao, Juanxiu Liu<sup>*</sup><br>
+*IEEE BIBM, 2024.*<br>
+[Paper](https://ieeexplore.ieee.org/abstract/document/10822625/)
+
+<p align="center"><img src="/images/UADSN.png" alt="Framework of UADSN" style="width: 100%; height: auto;" loading="lazy"></p>
+
+**[InfiMed: Low-Resource Medical MLLMs with Advancing Understanding and Reasoning](https://arxiv.org/abs/2505.23867)**<br>
+Zeyu Liu, Zhitian Hou, **Guanghao Zhu**, Zhijie Sang, Congkai Xie, Hongxia Yang<sup>*</sup><br>
+*arXiv:2505.23867, 2025.*<br>
+[Paper](https://arxiv.org/abs/2505.23867)
+
+<p align="center"><img src="/images/infimed.jpg" alt="Framework of InfiMed" style="width: 100%; height: auto;" loading="lazy"></p>
+
+**[Infi-MMR: Curriculum-Based Unlocking Multimodal Reasoning via Phased Reinforcement Learning in Multimodal Small Language Models](https://arxiv.org/abs/2505.23091)**<br>
+Zeyu Liu, Yuhang Liu, **Guanghao Zhu**, Congkai Xie, Zhen Li, Jianbo Yuan, Xinyao Wang, Qing Li, Shing-Chi Cheung, Shengyu Zhang, Fei Wu, Hongxia Yang<sup>*</sup><br>
+*arXiv:2505.23091, 2025.*<br>
 [Paper](https://arxiv.org/abs/2505.23091)
 
-![The framework of our InfiR](/images/infir.png)  
-[InfiR: Crafting Effective Small Language Models and Multimodal Small Language Models in Reasoning](https://arxiv.org/abs/2502.11573)  
-Congkai Xie, Shuo Cai, Wenjun Wang, Pengxiang Li, Zhijie Sang, Kejing Yang, Yiming Zhang, Zhen Li, **Guanghao Zhu**, Zeyu Liu, Yang Yu, Yuhang Liu, Su Lu, Baoyi He, Qi Zhou, Xiaotian Han, Jianbo Yuan, Shengyu Zhang, Fei Wu, Hongxia Yang*  
-*Arxiv*, 2025  
+<p align="center"><img src="/images/infimed.jpg" alt="Framework of Infi-MMR" style="width: 100%; height: auto;" loading="lazy"></p>
+
+**[InfiR: Crafting Effective Small Language Models and Multimodal Small Language Models in Reasoning](https://arxiv.org/abs/2502.11573)**<br>
+Congkai Xie, Shuo Cai, Wenjun Wang, Pengxiang Li, Zhijie Sang, Kejing Yang, Yiming Zhang, Zhen Li, **Guanghao Zhu**, Zeyu Liu, Yang Yu, Yuhang Liu, Su Lu, Baoyi He, Qi Zhou, Xiaotian Han, Jianbo Yuan, Shengyu Zhang, Fei Wu, Hongxia Yang<sup>*</sup><br>
+*arXiv:2502.11573, 2025.*<br>
 [Paper](https://arxiv.org/abs/2502.11573)
 
+<p align="center"><img src="/images/infir.png" alt="Framework of InfiR" style="width: 100%; height: auto;" loading="lazy"></p>
 
-![The framework of our AstMatch](/images/AstMatch.png)  
-[AstMatch: Adversarial Self-training Consistency Framework for Semi-Supervised Medical Image Segmentation](https://www.sciencedirect.com/science/article/pii/S0925231225011634)  
-**Guanghao Zhu**, Jing Zhang, Juanxiu Liu, Xiaohui Du, Ruqian Hao, Yong Liu, Lin Liu*  
-*Neurocomputing*, 2025  
-[Paper](https://www.sciencedirect.com/science/article/pii/S0925231225011634) / [Code](https://github.com/GuanghaoZhu663/AstMatch)  
+<small><sup>*</sup> Corresponding author.</small>
 
+## Selected Awards
 
-![The framework of our SKD-TSTSAN](/images/SKD-TSTSAN.png)  
-[Three-Stream Temporal-Shift Attention Network Based on Self-Knowledge Distillation for Micro-Expression Recognition](https://arxiv.org/abs/2406.17538)  
-**Guanghao Zhu**, Lin Liu, Yuhao Hu, Haixin Sun, Fang Liu, Xiaohui Du, Ruqian Hao, Juanxiu Liu, Yong Liu, Hao Deng, Jing Zhang*  
-*Arxiv*, 2024  
-[Paper](https://arxiv.org/abs/2406.17538) / [Code](https://github.com/GuanghaoZhu663/SKD-TSTSAN)  
-
-
-![The framework of our UADSN](/images/UADSN.png)  
-[UADSN: Uncertainty-Aware Dual-Stream Network for Facial Nerve Segmentation](https://ieeexplore.ieee.org/abstract/document/10822625/)  
-**Guanghao Zhu**, Lin Liu, Jing Zhang, Xiaohui Du, Ruqian Hao, Juanxiu Liu*  
-*BIBM*, 2024  
-[Paper](https://ieeexplore.ieee.org/abstract/document/10822625/)  
-
-Awards
-======
-National Scholarship in China (2023)  
-First Class Academic Scholarship for Postgraduates (2022/2023)
+- National Scholarship, China (2023)
+- Outstanding Graduate of Sichuan Province (2025)
+- First-Class Academic Scholarship for Postgraduates (2022, 2023)
