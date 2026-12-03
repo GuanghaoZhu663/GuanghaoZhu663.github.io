@@ -13,16 +13,30 @@ I am a Ph.D. student in the Department of Computing at [The Hong Kong Polytechni
 
 ## Research Interests
 
-My research focuses on biomedical multimodal large language models, with particular interests in continual pretraining, domain knowledge enhancement, multimodal data curation, efficient large-scale training, and model adaptation. I also have research experience in semi-supervised medical image segmentation and micro-expression analysis.
+My research focuses on reasoning in multimodal large language models and the development of biomedical multimodal large language models.
 
 ## Publications and Manuscripts
 
-<p align="center"><img src="/images/pipeline_PMC_InterCPT.png" alt="Pipeline of Beyond Captions" style="width: 100%; height: auto;" loading="lazy"></p>
+<p align="center"><img src="/images/beyond-captions-pipeline-v3.png" alt="Pipeline of Beyond Captions" style="width: 100%; height: auto;" loading="lazy"></p>
 
 **[Beyond Captions: Context-Grounded Reconstruction for Biomedical Multimodal Continued Pretraining](https://arxiv.org/abs/2606.01049)**<br>
 **Guanghao Zhu**, Zeyu Liu, Zhitian Hou, Pengkai Wang, Zhijie Sang, Yang Yu, Minheng Ni, Wenjun Wang, Yanggan Gu, Shuo Cai, Congkai Xie, Jianmin Wu, Hongxia Yang<sup>&#42;</sup><br>
 <em>Under review; arXiv:2606.01049.</em><br>
 [Paper](https://arxiv.org/abs/2606.01049)
+
+<p align="center"><img src="/images/infimed2-pipeline-v2.png" alt="Data construction and training pipeline of InfiMed2" style="width: 100%; height: auto;" loading="lazy"></p>
+
+**[InfiMed2: Medical MLLMs from Heterogeneous Evidence and Stability-Aware Explanatory Supervision](https://arxiv.org/abs/2609.34798)**<br>
+**Guanghao Zhu**<sup>&#8224;</sup>, Zeyu Liu<sup>&#8224;</sup>, Zhitian Hou<sup>&#8224;</sup>, Pengkai Wang, Zhijie Sang, Shuo Cai, Yang Yu, Yuanyi Wang, Yanggan Gu, Congkai Xie, Jianmin Wu, Hongxia Yang<sup>&#42;</sup><br>
+<em>Under review; arXiv:2609.34798.</em><br>
+[Paper](https://arxiv.org/abs/2609.34798)
+
+<p align="center"><img src="/images/mergepipe-overview.svg" alt="MergePipe planning, execution, and publication" style="width: 100%; height: auto;" loading="lazy"></p>
+
+**[MergePipe: A Budget-Aware Data Management System for Scalable LLM Merging](https://arxiv.org/abs/2612.04074)**<br>
+Yuanyi Wang<sup>&#8224;</sup>, **Guanghao Zhu**<sup>&#8224;</sup>, Yanggan Gu, Su Lu, Yifan Yang, Xijun Xiang, Xuhuan Li, Kunxi Li, Zihao Wang, Zhaoyi Yan, Congkai Xie, Jianmin Wu, Hongxia Yang<sup>&#42;</sup><br>
+<em>Under review; arXiv:2612.04074.</em><br>
+[Paper](https://arxiv.org/abs/2612.04074)
 
 <p align="center"><img src="/images/training_pipeline_infimed_foundation.png" alt="Training pipeline of InfiMed-Foundation" style="width: 100%; height: auto;" loading="lazy"></p>
 
@@ -42,7 +56,7 @@ My research focuses on biomedical multimodal large language models, with particu
 
 **[Three-Stream Temporal-Shift Attention Network Based on Self-Knowledge Distillation for Micro-Expression Recognition](https://arxiv.org/abs/2406.17538)**<br>
 **Guanghao Zhu**, Lin Liu, Yuhao Hu, Haixin Sun, Fang Liu, Xiaohui Du, Ruqian Hao, Juanxiu Liu, Yong Liu, Jing Zhang<sup>&#42;</sup><br>
-<em>Under review; arXiv:2406.17538.</em><br>
+<em>Neurocomputing, 2026.</em><br>
 [Paper](https://arxiv.org/abs/2406.17538) / [Code](https://github.com/GuanghaoZhu663/SKD-TSTSAN)
 
 <p align="center"><img src="/images/UADSN.png" alt="Framework of UADSN" style="width: 100%; height: auto;" loading="lazy"></p>
@@ -73,7 +87,7 @@ Congkai Xie, Shuo Cai, Wenjun Wang, Pengxiang Li, Zhijie Sang, Kejing Yang, Yimi
 <em>arXiv:2502.11573, 2025.</em><br>
 [Paper](https://arxiv.org/abs/2502.11573)
 
-<small><sup>&#42;</sup> Corresponding author.</small>
+<small><sup>&#8224;</sup> Equal contribution. <sup>&#42;</sup> Corresponding author.</small>
 
 ## Selected Awards
 
