@@ -13,7 +13,7 @@ I am a Ph.D. student in the Department of Computing at [The Hong Kong Polytechni
 
 ## Research Interests
 
-My research focuses on reasoning in multimodal large language models and the development of biomedical multimodal large language models.
+My research focuses on multimodal reasoning and biomedical multimodal large language models. I study how data mixing, mid-training, and post-training can help models connect visual evidence with domain knowledge. My current projects explore on-policy distillation (OPD) to improve multimodal reasoning and visual token pruning to reduce inference cost while preserving visual understanding.
 
 ## Publications and Manuscripts
 
